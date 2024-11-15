@@ -1,7 +1,7 @@
 # App blueprints
 
 * Harness Open Source and Harness Platform
-  * Standards
+  * [Standards](standards)
     * Defining "user-ready"
   * Screens
   * Tools and widgets
