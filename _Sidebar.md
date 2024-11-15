@@ -1,6 +1,6 @@
 # App blueprints
 
-- Standards
+- [Standards](standards)
 - Screens
 - Appshell
 - Tools and widgets
