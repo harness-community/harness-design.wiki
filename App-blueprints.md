@@ -1,3 +1,5 @@
 # Harness Open Source and Harness Platform #
 
 For each screen, a blueprint document that describes what is expected from a user’s perspective, and outlines the technical specification needed to execute a screen to a user-ready standard.
+
+- [Defining "user-ready"](defining-user-ready)
