@@ -8,9 +8,7 @@
 
 * The UI matches the XD team’s designs for consistency and accuracy.
 
-* Accessibility standards are met for inclusivity.
-
-* Internationalization standards are met for customer distribution.
+* Accessibility standards and internationalization standards are met for inclusivity.
 
 * The screen displays well across devices and browsers.
 
